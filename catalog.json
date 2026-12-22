@@ -1,0 +1,198 @@
+{
+  "brand": "wedo-software.com",
+  "website": "https://wedo-software.com",
+  "templates_repo_url": "https://github.com/wedo-software/apify-automation-templates",
+  "updated_at": "2026-12-22T02:37:40.797126+00:00",
+  "count": 14,
+  "actors": [
+    {
+      "slug": "wedo_software/wedo-scrape-cars-com-for-used-scraper",
+      "title": "Cars.com Used Car Listings & VIN Scraper",
+      "description": "Scrape Cars.com used, CPO & new car listings with 17-digit VIN, pricing, MSRP savings, mileage, deal badges, accident/1-owner history & dealer contacts. Fast HTTP-only API (zero browser burn) exporting strict Pydantic v2 JSON, CSV & Excel for n8n, Make & MCP.",
+      "categories": [
+        "ECOMMERCE",
+        "AUTOMATION"
+      ],
+      "store_url": "https://apify.com/wedo_software/wedo-scrape-cars-com-for-used-scraper",
+      "success_rate_pct": 0.0,
+      "users_30d": 0,
+      "total_runs": 17
+    },
+    {
+      "slug": "wedo_software/wedo-scrape-alibaba-com-products-verified",
+      "title": "Alibaba Scraper \u2014 Products & Verified Suppliers (125+ Fields)",
+      "description": "Scrape Alibaba.com products, Verified Suppliers, MOQ wholesale price tiers, Trade Assurance limits, OEM/ODM specs, and SGS/TUV factory audits as JSON, CSV, or Excel. Lightweight httpx engine with Pydantic v2 normalization and supplier trust scoring.",
+      "categories": [
+        "ECOMMERCE",
+        "LEAD_GENERATION",
+        "BUSINESS"
+      ],
+      "store_url": "https://apify.com/wedo_software/wedo-scrape-alibaba-com-products-verified",
+      "success_rate_pct": 0.0,
+      "users_30d": 0,
+      "total_runs": 2
+    },
+    {
+      "slug": "wedo_software/wedo-scrape-canadiantirecascraperret-com-canadia",
+      "title": "Canadian Tire Product, Price & Stock Scraper",
+      "description": "Scrape Canadian Tire (canadiantire.ca) products, CAD prices, discounts, SKUs, MPN/EAN, store stock, specs & reviews as JSON, CSV, or Excel. Fast httpx API.",
+      "categories": [
+        "ECOMMERCE",
+        "AUTOMATION"
+      ],
+      "store_url": "https://apify.com/wedo_software/wedo-scrape-canadiantirecascraperret-com-canadia",
+      "success_rate_pct": 0.0,
+      "users_30d": 0,
+      "total_runs": 15
+    },
+    {
+      "slug": "wedo_software/wedo-scrape-shopifyscraperproductspr-com-shopify",
+      "title": "Shopify Product, Price, SKU & Stock Inventory Scraper",
+      "description": "Fast browserless Shopify scraper to extract products, variant SKUs, real-time prices, compare-at discounts, stock availability, ratings & JSON-LD metadata from any Shopify store as JSON, CSV, or Excel.",
+      "categories": [
+        "ECOMMERCE",
+        "AUTOMATION",
+        "LEAD_GENERATION"
+      ],
+      "store_url": "https://apify.com/wedo_software/wedo-scrape-shopifyscraperproductspr-com-shopify",
+      "success_rate_pct": 0.0,
+      "users_30d": 0,
+      "total_runs": 19
+    },
+    {
+      "slug": "wedo_software/wedo-scrape-homedepotinventorycleara-com-home-de",
+      "title": "Home Depot Inventory Clearance & Price Tracker Scraper",
+      "description": "Scrape Home Depot clearance deals, $0.01 penny items, .03/.06 markdowns, local store stock, aisle locations, UPC/SKU IDs & deal scores as JSON, CSV, or Excel.",
+      "categories": [
+        "ECOMMERCE",
+        "BUSINESS",
+        "AUTOMATION"
+      ],
+      "store_url": "https://apify.com/wedo_software/wedo-scrape-homedepotinventorycleara-com-home-de",
+      "success_rate_pct": 0.0,
+      "users_30d": 0,
+      "total_runs": 1
+    },
+    {
+      "slug": "wedo_software/wedo-scrape-carpartscraperusedautopa-com-car-par",
+      "title": "Car-Part Scraper \u2014 Used Auto Parts Prices & Recycler Stock",
+      "description": "Extract used auto parts prices, OEM & Hollander interchange numbers, ARA condition grades, VINs, donor mileage, warranties, and salvage yard stock from carpartscraperusedautopa.com. Fast zero-browser httpx scraper exporting Pydantic-validated JSON, CSV, Excel, API & MCP feeds.",
+      "categories": [
+        "ECOMMERCE",
+        "AUTOMATION"
+      ],
+      "store_url": "https://apify.com/wedo_software/wedo-scrape-carpartscraperusedautopa-com-car-par",
+      "success_rate_pct": 0.0,
+      "users_30d": 0,
+      "total_runs": 15
+    },
+    {
+      "slug": "wedo_software/wedo-scrape-website-sales-ux-auditor",
+      "title": "Website UX, Tech-Stack & B2B Sales Auditor",
+      "description": "Audit websites, Apify lead datasets & PDF proposals in milliseconds via lightweight httpx. Score UX, Technical SEO, AI-Search (GEO), Security Headers, 50+ Tech-Stack signals & generate CRM/n8n/Clay-ready outreach payloads.",
+      "categories": [
+        "LEAD_GENERATION",
+        "SEO_TOOLS",
+        "AUTOMATION"
+      ],
+      "store_url": "https://apify.com/wedo_software/wedo-scrape-website-sales-ux-auditor",
+      "success_rate_pct": 0.0,
+      "users_30d": 0,
+      "total_runs": 5
+    },
+    {
+      "slug": "wedo_software/wedo-scrape-stockout-surge-pricing-engine",
+      "title": "B2B Stockout Gap & Dynamic Surge-Pricing Engine",
+      "description": "Detect B2B distributor stockouts & backorders across WebstaurantStore, Parts Town, KaTom & PDF/CSV feeds. Computes competitor-capped surge prices, 0-100 opportunity scores, inventory margin upside & ERP/n8n/Slack JSON via fast httpx.",
+      "categories": [
+        "BUSINESS",
+        "ECOMMERCE",
+        "AUTOMATION"
+      ],
+      "store_url": "https://apify.com/wedo_software/wedo-scrape-stockout-surge-pricing-engine",
+      "success_rate_pct": 0.0,
+      "users_30d": 0,
+      "total_runs": 15
+    },
+    {
+      "slug": "wedo_software/wedo-scrape-used-car-deal-arbitrage-scorer",
+      "title": "Used Car Deal & Arbitrage Scorer",
+      "description": "Actionable Used Car Deal & Arbitrage Scorer API: turn raw datasets, URLs & PDFs into scored B2B decisions & CRM/n8n-ready JSON. High-precision Pay-Per-Event",
+      "categories": [
+        "ECOMMERCE",
+        "LEAD_GENERATION"
+      ],
+      "store_url": "https://apify.com/wedo_software/wedo-scrape-used-car-deal-arbitrage-scorer",
+      "success_rate_pct": 0.0,
+      "users_30d": 0,
+      "total_runs": 5
+    },
+    {
+      "slug": "wedo_software/wedo-scrape-price-drop-stock-watcher",
+      "title": "Competitor Price Tracker & Stockout Alert Watcher",
+      "description": "Track competitor prices, stockouts & restocks via lightweight 256MB HTTP/JSON-LD & ETag 304 caching. Diff snapshots, spot surge-pricing arbitrage & fire instant Slack, Telegram, Discord, Make or n8n webhook alerts.",
+      "categories": [
+        "ECOMMERCE",
+        "AUTOMATION",
+        "BUSINESS"
+      ],
+      "store_url": "https://apify.com/wedo_software/wedo-scrape-price-drop-stock-watcher",
+      "success_rate_pct": 0.0,
+      "users_30d": 0,
+      "total_runs": 23
+    },
+    {
+      "slug": "wedo_software/wedo-scrape-autoscout24-eu-listings-scraper",
+      "title": "AutoScout24 EU Car Listings & Price Scraper",
+      "description": "Extract structured AutoScout24 EU Car Listings & Price listings, pricing & metadata from autoscout24.com as JSON, CSV, or Excel. Fast Pay-Per-Event API for",
+      "categories": [
+        "ECOMMERCE",
+        "LEAD_GENERATION"
+      ],
+      "store_url": "https://apify.com/wedo_software/wedo-scrape-autoscout24-eu-listings-scraper",
+      "success_rate_pct": 0.0,
+      "users_30d": 0,
+      "total_runs": 1
+    },
+    {
+      "slug": "wedo_software/car-part-scraper-used-auto-parts-prices-re",
+      "title": "Car-Part Scraper \u2014 Used Auto Parts Prices & Recycler Stock",
+      "description": "Fast, reliable Car-Part Scraper \u2014 Used Auto Parts Prices & Recycler Stock API & scraper for carpartscraperusedautopartspricesre.com. Structured Pydantic JSON",
+      "categories": [
+        "ECOMMERCE",
+        "AUTOMATION"
+      ],
+      "store_url": "https://apify.com/wedo_software/car-part-scraper-used-auto-parts-prices-re",
+      "success_rate_pct": 0.0,
+      "users_30d": 0,
+      "total_runs": 17
+    },
+    {
+      "slug": "wedo_software/wedo-scrape-mobile-de-0-8-unlimited-search-detail-rich",
+      "title": "Mobile.de Scraper \u2014 Car Listings, Prices & Dealer Data",
+      "description": "Fast 256 MB HTTPX Mobile.de car scraper extracting prices, VAT, mileage, specs, VIN & dealer data as strict Pydantic v2 JSON/CSV/Excel. Pay-Per-Event API for n8n, Make & AI agents.",
+      "categories": [
+        "ECOMMERCE",
+        "LEAD_GENERATION"
+      ],
+      "store_url": "https://apify.com/wedo_software/wedo-scrape-mobile-de-0-8-unlimited-search-detail-rich",
+      "success_rate_pct": 0.0,
+      "users_30d": 0,
+      "total_runs": 3
+    },
+    {
+      "slug": "wedo_software/wedo-scrape-kitchen-parts",
+      "title": "Commercial Kitchen Parts Scraper \u2014 OEM Stock & Pricing",
+      "description": "Scrape live US & UK commercial kitchen parts prices, stock counts, lead times, OEM/OCM cross-refs & +8% to +12% stockout surge targets across Parts Town, WebstaurantStore, AllPoints, McCombs Supply & CaterSparesUK. Fast 256 MB pure HTTPX engine with Pydantic v2 schema.",
+      "categories": [
+        "ECOMMERCE",
+        "BUSINESS",
+        "AUTOMATION"
+      ],
+      "store_url": "https://apify.com/wedo_software/wedo-scrape-kitchen-parts",
+      "success_rate_pct": 0.0,
+      "users_30d": 0,
+      "total_runs": 20
+    }
+  ]
+}
