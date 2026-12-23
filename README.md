@@ -4,6 +4,7 @@ Production-ready n8n workflows, MCP server configs, and verified sample JSON out
 
 | Actor | Slug | Store |
 |---|---|---|
+| [Restaurant Menu Scraper](actors/wedo-software-wedo-scrape-menu/README.md) | `wedo_software/wedo-scrape-menu` | [Run on Apify](https://apify.com/wedo_software/wedo-scrape-menu) |
 | [Cars.com Used Car Listings & VIN Scraper](actors/wedo-software-wedo-scrape-cars-com-for-used-scraper/README.md) | `wedo_software/wedo-scrape-cars-com-for-used-scraper` | [Run on Apify](https://apify.com/wedo_software/wedo-scrape-cars-com-for-used-scraper) |
 | [Alibaba Scraper — Products & Verified Suppliers (125+ Fields)](actors/wedo-software-wedo-scrape-alibaba-com-products-verified/README.md) | `wedo_software/wedo-scrape-alibaba-com-products-verified` | [Run on Apify](https://apify.com/wedo_software/wedo-scrape-alibaba-com-products-verified) |
 | [Canadian Tire Product, Price & Stock Scraper](actors/wedo-software-wedo-scrape-canadiantirecascraperret-com-canadia/README.md) | `wedo_software/wedo-scrape-canadiantirecascraperret-com-canadia` | [Run on Apify](https://apify.com/wedo_software/wedo-scrape-canadiantirecascraperret-com-canadia) |
@@ -18,6 +19,7 @@ Production-ready n8n workflows, MCP server configs, and verified sample JSON out
 | [Car-Part Scraper — Used Auto Parts Prices & Recycler Stock](actors/wedo-software-car-part-scraper-used-auto-parts-prices-re/README.md) | `wedo_software/car-part-scraper-used-auto-parts-prices-re` | [Run on Apify](https://apify.com/wedo_software/car-part-scraper-used-auto-parts-prices-re) |
 | [Mobile.de Scraper — Car Listings, Prices & Dealer Data](actors/wedo-software-wedo-scrape-mobile-de-0-8-unlimited-search-detail-rich/README.md) | `wedo_software/wedo-scrape-mobile-de-0-8-unlimited-search-detail-rich` | [Run on Apify](https://apify.com/wedo_software/wedo-scrape-mobile-de-0-8-unlimited-search-detail-rich) |
 | [Commercial Kitchen Parts Scraper — OEM Stock & Pricing](actors/wedo-software-wedo-scrape-kitchen-parts/README.md) | `wedo_software/wedo-scrape-kitchen-parts` | [Run on Apify](https://apify.com/wedo_software/wedo-scrape-kitchen-parts) |
+| [Contact Information Scraper](actors/wedo-software-wedo-scrape-contact/README.md) | `wedo_software/wedo-scrape-contact` | [Run on Apify](https://apify.com/wedo_software/wedo-scrape-contact) |
 
 ---
 Built by [Wedo Software](https://wedo-software.com?utm_source=github&utm_campaign=templates-index).
