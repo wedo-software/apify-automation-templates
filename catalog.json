@@ -2,9 +2,23 @@
   "brand": "wedo-software.com",
   "website": "https://wedo-software.com",
   "templates_repo_url": "https://github.com/wedo-software/apify-automation-templates",
-  "updated_at": "2026-12-23T15:02:10.725780+00:00",
-  "count": 14,
+  "updated_at": "2026-12-23T21:01:53.185157+00:00",
+  "count": 16,
   "actors": [
+    {
+      "slug": "wedo_software/wedo-scrape-menu",
+      "title": "Restaurant Menu Scraper",
+      "description": "AI Restaurant Menu Scraper: Extract prices, descriptions, and allergens from images, PDFs, or web pages using OCR. Turn any restaurant URL into a structured Menu API.",
+      "categories": [
+        "AI",
+        "DEVELOPER_TOOLS",
+        "AGENTS"
+      ],
+      "store_url": "https://apify.com/wedo_software/wedo-scrape-menu",
+      "success_rate_pct": 97.0,
+      "users_30d": 3,
+      "total_runs": 25468
+    },
     {
       "slug": "wedo_software/wedo-scrape-cars-com-for-used-scraper",
       "title": "Cars.com Used Car Listings & VIN Scraper",
@@ -193,6 +207,20 @@
       "success_rate_pct": 0.0,
       "users_30d": 0,
       "total_runs": 20
+    },
+    {
+      "slug": "wedo_software/wedo-scrape-contact",
+      "title": "Contact Information Scraper",
+      "description": "Easily scrape website contacts with our AI scraper. We deep-crawl domains to automatically extract hidden emails, phone numbers, and addresses. If you need to scrape website contacts for B2B lead generation, automate it here and export clean data directly to CSV or JSON.",
+      "categories": [
+        "LEAD_GENERATION",
+        "AI",
+        "AGENTS"
+      ],
+      "store_url": "https://apify.com/wedo_software/wedo-scrape-contact",
+      "success_rate_pct": 100.0,
+      "users_30d": 0,
+      "total_runs": 216
     }
   ]
 }
