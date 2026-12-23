@@ -2,7 +2,7 @@
   "brand": "wedo-software.com",
   "website": "https://wedo-software.com",
   "templates_repo_url": "https://github.com/wedo-software/apify-automation-templates",
-  "updated_at": "2026-12-23T02:51:33.769579+00:00",
+  "updated_at": "2026-12-23T08:50:26.671927+00:00",
   "count": 14,
   "actors": [
     {
@@ -16,7 +16,7 @@
       "store_url": "https://apify.com/wedo_software/wedo-scrape-cars-com-for-used-scraper",
       "success_rate_pct": 0.0,
       "users_30d": 0,
-      "total_runs": 18
+      "total_runs": 19
     },
     {
       "slug": "wedo_software/wedo-scrape-alibaba-com-products-verified",
@@ -43,7 +43,7 @@
       "store_url": "https://apify.com/wedo_software/wedo-scrape-canadiantirecascraperret-com-canadia",
       "success_rate_pct": 0.0,
       "users_30d": 0,
-      "total_runs": 16
+      "total_runs": 17
     },
     {
       "slug": "wedo_software/wedo-scrape-shopifyscraperproductspr-com-shopify",
@@ -57,7 +57,7 @@
       "store_url": "https://apify.com/wedo_software/wedo-scrape-shopifyscraperproductspr-com-shopify",
       "success_rate_pct": 0.0,
       "users_30d": 0,
-      "total_runs": 20
+      "total_runs": 21
     },
     {
       "slug": "wedo_software/wedo-scrape-homedepotinventorycleara-com-home-de",
@@ -84,7 +84,7 @@
       "store_url": "https://apify.com/wedo_software/wedo-scrape-carpartscraperusedautopa-com-car-par",
       "success_rate_pct": 0.0,
       "users_30d": 0,
-      "total_runs": 16
+      "total_runs": 17
     },
     {
       "slug": "wedo_software/wedo-scrape-website-sales-ux-auditor",
@@ -112,7 +112,7 @@
       "store_url": "https://apify.com/wedo_software/wedo-scrape-stockout-surge-pricing-engine",
       "success_rate_pct": 0.0,
       "users_30d": 0,
-      "total_runs": 16
+      "total_runs": 17
     },
     {
       "slug": "wedo_software/wedo-scrape-used-car-deal-arbitrage-scorer",
@@ -139,7 +139,7 @@
       "store_url": "https://apify.com/wedo_software/wedo-scrape-price-drop-stock-watcher",
       "success_rate_pct": 0.0,
       "users_30d": 0,
-      "total_runs": 24
+      "total_runs": 25
     },
     {
       "slug": "wedo_software/wedo-scrape-autoscout24-eu-listings-scraper",
@@ -165,7 +165,7 @@
       "store_url": "https://apify.com/wedo_software/car-part-scraper-used-auto-parts-prices-re",
       "success_rate_pct": 0.0,
       "users_30d": 0,
-      "total_runs": 18
+      "total_runs": 19
     },
     {
       "slug": "wedo_software/wedo-scrape-mobile-de-0-8-unlimited-search-detail-rich",
