@@ -1,0 +1,60 @@
+{
+  "name": "Wedo Apify \u2014 Mobile.de Scraper \u2014 Car Listings, Prices & Dealer Data",
+  "nodes": [
+    {
+      "id": "manual-trigger",
+      "name": "Run Manually",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        240,
+        300
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "apify-http",
+      "name": "Call Mobile.de Scraper \u2014 Car Listings, Prices & Dealer Data",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        480,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/wedo_software~wedo-scrape-mobile-de-0-8-unlimited-search-detail-rich/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "token",
+              "value": "={{ $env.APIFY_TOKEN }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"maxItems\": 25}"
+      }
+    }
+  ],
+  "connections": {
+    "Run Manually": {
+      "main": [
+        [
+          {
+            "node": "Call Mobile.de Scraper \u2014 Car Listings, Prices & Dealer Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "source": "wedo-software",
+    "storeUrl": "https://apify.com/wedo_software/wedo-scrape-mobile-de-0-8-unlimited-search-detail-rich"
+  }
+}
